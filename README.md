@@ -13,7 +13,7 @@ Animations, themes and wallpapers for PowerShell on Windows.
 ## Install
 
 ```powershell
-irm https://raw.githubusercontent.com/debarjunthakur/aniterm/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/Itshardtofindagoodname/aniterm/main/install.ps1 | iex
 ```
 
 Open a new PowerShell window afterwards. Run the same command to upgrade.

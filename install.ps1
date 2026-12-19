@@ -1,5 +1,5 @@
 # aniterm installer for Windows (PowerShell 5.1+ or PowerShell 7).
-#   irm https://raw.githubusercontent.com/debarjunthakur/aniterm/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/Itshardtofindagoodname/aniterm/main/install.ps1 | iex
 #
 # Downloads the release zip, checks its SHA-256 against checksums.txt, installs
 # aniterm.exe under %LOCALAPPDATA%\Programs\aniterm, adds that folder to your user
@@ -8,7 +8,7 @@
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 
-$Repo = if ($env:ANITERM_REPO) { $env:ANITERM_REPO } else { 'debarjunthakur/aniterm' }
+$Repo = if ($env:ANITERM_REPO) { $env:ANITERM_REPO } else { 'Itshardtofindagoodname/aniterm' }
 $Version = if ($env:ANITERM_VERSION) { $env:ANITERM_VERSION } else { 'latest' }
 
 $arch = if ([System.Environment]::Is64BitOperatingSystem) {
